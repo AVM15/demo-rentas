@@ -30,7 +30,7 @@ On a phone (the owner's panel and the public site):
 
 <img src="docs/06-mobile-today.png" width="240" alt="Mobile dashboard"> <img src="docs/07-mobile-website.png" width="240" alt="Mobile website">
 
-*The public website is in Spanish: it is what the rental shop's own customers see. The owner's panel (shown here in English) can be switched between English and Spanish. Each client gets only the modules they need.*
+*The public website and the printed work order are shown for a Spanish-speaking client (a different demo brand): that is what the rental shop's own customers see. The owner's panel, shown here in English, can be switched between English and Spanish. Each client gets only the modules they need.*
 
 ## Built-in quality
 - 2FA login, per-business data isolation (PostgreSQL Row Level Security), audit log
