@@ -24,12 +24,13 @@ Rental shops run on notebooks and WhatsApp: nobody knows for sure which unit is 
 |---|---|
 | ![Inventory](docs/04-inventory.png) | ![Rentals](docs/05-rentals.png) |
 | ![Public website](docs/01-website-home.png) | ![Equipment page](docs/02-website-equipment-page.png) |
+| ![Digital work order](docs/08-work-order-detail.png) | ![Work order PDF](docs/09-work-order-pdf.png) |
 
 On a phone (the owner's panel and the public site):
 
 <img src="docs/06-mobile-today.png" width="240" alt="Mobile dashboard"> <img src="docs/07-mobile-website.png" width="240" alt="Mobile website">
 
-*The demo panel also has CRM and accounting modules enabled, which is why they show in the side menu; each client gets only the modules they need.*
+*The public website is in Spanish: it is what the rental shop's own customers see. The owner's panel (shown here in English) can be switched between English and Spanish. Each client gets only the modules they need.*
 
 ## Built-in quality
 - 2FA login, per-business data isolation (PostgreSQL Row Level Security), audit log
